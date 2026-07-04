@@ -31,9 +31,6 @@ diabetic-retinopathy-detection/
 ├── .streamlit/
 │   └── config.toml
 │
-├── models/
-│   └──                           # .h5 model
-│
 ├── notebooks/
 │   └── RetinaCheck_notebook      # EDA, preprocessing, & pre-trained model
 │
