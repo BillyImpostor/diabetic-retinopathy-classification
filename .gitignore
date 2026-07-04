@@ -4,9 +4,7 @@ venv/
 env/
 
 # .h5
-models/best_densenet121.h5
-models/best_efficientnetb4.h5
-models/best_resnet50v2.h5
+models/
 
 # Python & Streamlit Cache
 __pycache__/
