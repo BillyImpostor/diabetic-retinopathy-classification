@@ -13,10 +13,10 @@
 | Attribute        | Details                               |
 |------------------|---------------------------------------|
 | **Author**       | Cheisa Billy Putra Antoni             |
-|                  | Muthia Az Zahra                       |
 |                  | Farah Maulidya Ariesta                |
+|                  | Muthia Az Zahra                       |
 | **Date**         | July 4, 2026                          |
-| **Type**         | Transfer Learning — Pre-Trainel Model |
+| **Type**         | Transfer Learning — Pre-Trained Model |
 | **Goal**         | Diabetic Retinopathy Detection        |
 | **Architecture** | EfficientNetB4                        |
 | **Language**     | Python 3.11.9                         |
@@ -86,4 +86,4 @@ diabetic-retinopathy-detection/
 
 ## 👤 Author
 
-**Cheisa Billy Putra Antoni**<br>**Muthia Az Zahra**<br>**Farah Maulidya Ariesta**<br>📅 July 4, 2026
+**Cheisa Billy Putra Antoni**<br>**Farah Maulidya Ariesta**<br>**Muthia Az Zahra**<br>📅 July 4, 2026
